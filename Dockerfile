@@ -48,7 +48,7 @@ RUN git clone https://gitlab.tudelft.nl/citg/wavemodels/swan.git
 WORKDIR /opt/swan
 
 ## Lock to latest tested commit
-# RUN git checkout 8e819946613f544ddfa7b4a144b3ee090a4cc20e 
+RUN git checkout 5afd57e1754d404171c0e67fbfa064cba689936f 
 
 ## Configure and build with MPI and netCDF support
 RUN mkdir build && cd build && \
