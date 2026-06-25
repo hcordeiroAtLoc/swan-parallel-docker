@@ -24,7 +24,7 @@ This repository allows users to run serial or parallel SWAN simulations without 
 Clone the repository and build the Docker image:
 
 ```bash
-git clone https://github.com/hcordeiroAtLoc/<your-repository>.git
+git clone https://github.com/hcordeiroAtLoc/swan-parallel-docker.git
 cd swan-parallel-docker
 
 docker build -t swan4151 .
